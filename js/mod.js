@@ -1,2 +1,3 @@
 modinfo
 modingo
+de
